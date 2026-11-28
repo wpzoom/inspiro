@@ -144,6 +144,23 @@ function inspiroBuildStyleTag(control, value, cssProperty) {
 			$('.site-header .custom-logo-text').text(to);
 		});
 	});
+	// custom logo width (px), mirrors inspiro_get_logo_width_css() in inc/dynamic-css/logo.php
+	wp.customize('custom_logo_width', function (value) {
+		value.bind(function (to) {
+			var width = parseInt(to, 10) || 0;
+			var css = '';
+			if (width > 0) {
+				css += 'body.wp-custom-logo .site-header .custom-logo-link { max-width: 100%; }\n';
+				css += 'body.wp-custom-logo .site-header .custom-logo-link img { width: ' + width + 'px; max-width: 100%; height: auto; max-height: none; object-fit: contain; }\n';
+				css += 'body.wp-custom-logo .site-header.headroom--not-top .custom-logo-link img { width: auto; max-width: min(' + width + 'px, 100%); max-height: 70px; }\n';
+			}
+			var $style = $('#inspiro-logo-width-css');
+			if (!$style.length) {
+				$style = $('<style id="inspiro-logo-width-css"></style>').appendTo('head');
+			}
+			$style.text(css);
+		});
+	});
 	// custom logo text color
 	wp.customize('color_header_custom_logo_text', function (value) {
 		value.bind(function (to) {

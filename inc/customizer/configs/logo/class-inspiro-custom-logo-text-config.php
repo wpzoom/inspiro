@@ -42,6 +42,14 @@ class Inspiro_Custom_Logo_Text_Config {
 						'sanitize_callback' => 'inspiro_sanitize_checkbox',
 					),
 				),
+				array(
+					'id'   => 'custom_logo_width',
+					'args' => array(
+						'default'           => 0,
+						'transport'         => 'postMessage',
+						'sanitize_callback' => 'absint',
+					),
+				),
 			),
 			'control' => array(
 				array(
@@ -62,6 +70,21 @@ class Inspiro_Custom_Logo_Text_Config {
 						'description' => esc_html__( 'Display the site tagline below the logo or site title in the header.', 'inspiro' ),
 						'section'     => 'title_tagline',
 						'priority'    => 6,
+					),
+				),
+				array(
+					'id'           => 'custom_logo_width',
+					'control_type' => 'Inspiro_Customize_Range_Control',
+					'args'         => array(
+						'label'       => esc_html__( 'Logo Width (px)', 'inspiro' ),
+						'description' => esc_html__( 'Width of the logo image in the header. Set to 0 to use the default size.', 'inspiro' ),
+						'section'     => 'title_tagline',
+						'priority'    => 9,
+						'input_attrs' => array(
+							'min'  => 0,
+							'max'  => 600,
+							'step' => 5,
+						),
 					),
 				),
 			),
