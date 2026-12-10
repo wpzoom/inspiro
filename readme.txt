@@ -2,7 +2,7 @@
 Contributors: WPZOOM
 Requires at least: 6.4
 Tested up to: 7.2
-Version: 2.3.6
+Version: 2.3.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Tags: one-column, right-sidebar, flexible-header, custom-colors, custom-header, custom-menu, custom-logo, editor-style, featured-images, footer-widgets, post-formats, rtl-language-support, sticky-post, theme-options, threaded-comments, translation-ready
@@ -111,6 +111,10 @@ Source: https://stocksnap.io/photo/autumn-trees-WV0YTVMU7P
 Screenshot image: generated using AI (ChatGPT)
 
 == Changelog ==
+
+= 2.3.7 =
+* New: "Edit your site with AI" card on the theme dashboard, with WPZOOM AI Connect first in the recommended plugins
+* New: Logo Width option (Customize > Site Identity)
 
 = 2.3.6 =
 * Improved: Upgrading to Inspiro Premium: a copy of your theme settings and widgets is saved before the upgrade starts, and your settings are only converted when the uploaded file really is Inspiro Premium

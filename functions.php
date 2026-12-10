@@ -15,7 +15,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Define Constants
  */
-define( 'INSPIRO_THEME_VERSION', '2.3.6' );
+define( 'INSPIRO_THEME_VERSION', '2.3.7' );
 define( 'INSPIRO_THEME_DIR', trailingslashit( get_template_directory() ) );
 define( 'INSPIRO_THEME_URI', trailingslashit( esc_url( get_template_directory_uri() ) ) );
 define( 'INSPIRO_THEME_ASSETS_URI', INSPIRO_THEME_URI . 'dist' );
@@ -32,6 +32,11 @@ if ( version_compare( $GLOBALS['wp_version'], '5.3', '<' ) ) {
  * Recommended Plugins
  */
 require INSPIRO_THEME_DIR . 'inc/classes/class-tgm-plugin-activation.php';
+
+/**
+ * WPZOOM AI Connect installer: one-click install of the recommended AI Connect plugin from the theme dashboard.
+ */
+require_once INSPIRO_THEME_DIR . 'inc/classes/class-wpzoom-ai-connect-installer.php';
 
 /**
  * Setup helper functions.

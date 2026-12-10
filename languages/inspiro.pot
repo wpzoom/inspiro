@@ -2,14 +2,14 @@
 # This file is distributed under the GNU General Public License v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Inspiro 2.2.3\n"
+"Project-Id-Version: Inspiro 2.3.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/theme/inspiro\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-07T10:23:54+00:00\n"
+"POT-Creation-Date: 2026-12-10T19:55:24+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: inspiro\n"
@@ -163,7 +163,7 @@ msgstr ""
 
 #: inc/admin-notice.php:102
 #: inc/admin/pages/quick-start.php:27
-#: inc/admin/pages/quick-start.php:253
+#: inc/admin/pages/quick-start.php:410
 #: inc/admin/pages/vs-pro.php:355
 msgid "Inspiro Premium"
 msgstr ""
@@ -193,6 +193,51 @@ msgstr ""
 
 #: inc/admin-notice.php:190
 msgid "Click here"
+msgstr ""
+
+#: inc/admin/design-library-button.php:44
+msgid "Design Library"
+msgstr ""
+
+#: inc/admin/design-library-button.php:46
+msgid "Activate the free Inspiro Starter Sites plugin to open the Design Library"
+msgstr ""
+
+#: inc/admin/design-library-button.php:47
+msgid "Install the free Inspiro Starter Sites plugin to open the Design Library"
+msgstr ""
+
+#: inc/admin/design-library-button.php:49
+msgid "The Design Library (ready-made patterns and an AI page builder) is part of the free Inspiro Starter Sites plugin. Activate it now?"
+msgstr ""
+
+#: inc/admin/design-library-button.php:50
+msgid "The Design Library (ready-made patterns and an AI page builder) is part of the free Inspiro Starter Sites plugin. Install and activate it now?"
+msgstr ""
+
+#: inc/admin/design-library-button.php:51
+#: inc/admin/pages/quick-start.php:172
+msgid "Activating…"
+msgstr ""
+
+#: inc/admin/design-library-button.php:51
+msgid "Installing…"
+msgstr ""
+
+#: inc/admin/design-library-button.php:52
+msgid "Reload to open"
+msgstr ""
+
+#: inc/admin/design-library-button.php:53
+msgid "Inspiro Starter Sites is active. Save your changes, then reload the editor to open the Design Library."
+msgstr ""
+
+#: inc/admin/design-library-button.php:54
+msgid "Reload now"
+msgstr ""
+
+#: inc/admin/design-library-button.php:55
+msgid "Something went wrong. Please try again, or install Inspiro Starter Sites from the Plugins page."
 msgstr ""
 
 #: inc/admin/pages/demo.php:17
@@ -228,7 +273,7 @@ msgid "Install Inspiro Starter Sites"
 msgstr ""
 
 #: inc/admin/pages/demo.php:48
-#: inc/admin/pages/quick-start.php:159
+#: inc/admin/pages/quick-start.php:316
 msgid "https://www.wpzoom.com/documentation/inspiro-lite/inspiro-lite-importing-the-demo-content/"
 msgstr ""
 
@@ -288,6 +333,7 @@ msgid "More Info"
 msgstr ""
 
 #: inc/admin/pages/demos.php:129
+#: inc/admin/pages/quick-start.php:83
 msgid "Preview"
 msgstr ""
 
@@ -350,11 +396,11 @@ msgstr ""
 
 #: inc/admin/pages/main-menu.php:110
 #: inc/admin/pages/quick-start.php:15
-#: inc/admin/pages/quick-start.php:50
-#: inc/admin/pages/quick-start.php:182
-#: inc/admin/pages/quick-start.php:203
-#: inc/admin/pages/quick-start.php:221
-#: inc/admin/pages/quick-start.php:241
+#: inc/admin/pages/quick-start.php:205
+#: inc/admin/pages/quick-start.php:339
+#: inc/admin/pages/quick-start.php:360
+#: inc/admin/pages/quick-start.php:378
+#: inc/admin/pages/quick-start.php:398
 #: inc/classes/class-inspiro-custom-wp-admin-menu.php:122
 #: inc/classes/class-inspiro-custom-wp-admin-menu.php:123
 msgid "Customize"
@@ -367,8 +413,8 @@ msgid "Install Premium"
 msgstr ""
 
 #: inc/admin/pages/main-menu.php:139
-#: inc/admin/pages/plugins.php:55
-#: inc/admin/pages/plugins.php:62
+#: inc/admin/pages/plugins.php:60
+#: inc/admin/pages/plugins.php:67
 msgid "Recommended Plugins"
 msgstr ""
 
@@ -376,60 +422,60 @@ msgstr ""
 msgid "Changelog"
 msgstr ""
 
-#: inc/admin/pages/plugins.php:56
+#: inc/admin/pages/plugins.php:61
 msgid "Install and activate recommended plugins to ensure full functionality of your theme."
 msgstr ""
 
-#: inc/admin/pages/plugins.php:65
+#: inc/admin/pages/plugins.php:70
 msgid "Install & Activate Recommended Plugins"
 msgstr ""
 
-#: inc/admin/pages/plugins.php:88
-#: inc/admin/pages/plugins.php:166
+#: inc/admin/pages/plugins.php:93
+#: inc/admin/pages/plugins.php:171
 msgid "Install & Activate"
 msgstr ""
 
-#: inc/admin/pages/plugins.php:92
-#: inc/admin/pages/plugins.php:170
+#: inc/admin/pages/plugins.php:97
+#: inc/admin/pages/plugins.php:175
 #: inc/classes/class-tgm-plugin-activation.php:2349
 msgid "Active"
 msgstr ""
 
-#: inc/admin/pages/plugins.php:96
+#: inc/admin/pages/plugins.php:101
 #: inc/classes/class-tgm-plugin-activation.php:2750
 msgid "Activate"
 msgstr ""
 
-#: inc/admin/pages/plugins.php:108
+#: inc/admin/pages/plugins.php:113
 #: inc/classes/class-tgm-plugin-activation.php:2304
 msgid "Recommended"
 msgstr ""
 
-#: inc/admin/pages/plugins.php:111
-#: inc/admin/pages/plugins.php:186
+#: inc/admin/pages/plugins.php:116
+#: inc/admin/pages/plugins.php:191
 msgid "View on wordpress.org"
 msgstr ""
 
-#: inc/admin/pages/plugins.php:116
-#: inc/admin/pages/plugins.php:191
+#: inc/admin/pages/plugins.php:121
+#: inc/admin/pages/plugins.php:196
 #, php-format
 msgid "%s out of 5 stars"
 msgstr ""
 
-#: inc/admin/pages/plugins.php:122
-#: inc/admin/pages/plugins.php:197
+#: inc/admin/pages/plugins.php:127
+#: inc/admin/pages/plugins.php:202
 msgid "Active Installations"
 msgstr ""
 
-#: inc/admin/pages/plugins.php:146
+#: inc/admin/pages/plugins.php:151
 msgid "Nice to Have Plugins"
 msgstr ""
 
-#: inc/admin/pages/plugins.php:148
+#: inc/admin/pages/plugins.php:153
 msgid "These plugins are not required but can enhance your website with additional features."
 msgstr ""
 
-#: inc/admin/pages/plugins.php:183
+#: inc/admin/pages/plugins.php:188
 msgid "Optional"
 msgstr ""
 
@@ -447,260 +493,403 @@ msgid "https://www.wpzoom.com/themes/inspiro-lite/upgrade/?utm_source=wpadmin&ut
 msgstr ""
 
 #: inc/admin/pages/quick-start.php:19
-#: inc/admin/pages/quick-start.php:330
-#: inc/admin/pages/quick-start.php:710
+#: inc/admin/pages/quick-start.php:487
+#: inc/admin/pages/quick-start.php:867
 #: inc/admin/pages/upgrade.php:24
 #: inc/admin/pages/vs-pro.php:432
 msgid "Get Inspiro Premium &rarr;"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:33
+#: inc/admin/pages/quick-start.php:56
+msgid "One click installs and activates the free Inspiro Starter Sites plugin."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:58
+msgid "One click activates the free Inspiro Starter Sites plugin."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:63
+msgid "Start your site"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:64
+msgid "Two ways to begin. The starter pages are already on your site and take a minute to publish. The demos are complete websites you import with every page, image and plugin in place."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:68
+msgid "Starter pages"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:68
+msgid "Included with the theme"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:69
+msgid "A simple home page, a few inner pages and some posts, built from regular blocks. Pick a layout to preview it; you can switch until you publish."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:81
+msgid "Selected"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:93
+msgid "Ready-made demo sites"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:93
+msgid "Free Inspiro Starter Sites plugin"
+msgstr ""
+
+#. translators: %d: number of free demos.
+#: inc/admin/pages/quick-start.php:98
+#, php-format
+msgid "%d free demos: complete websites for agencies, shops, restaurants, portfolios and more, imported in one click with all pages, images, menus and plugins set up."
+msgstr ""
+
+#. translators: %d: number of premium demos.
+#: inc/admin/pages/quick-start.php:105
+#, php-format
+msgid "Inspiro Premium adds %d more designs."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:121
+#: inc/admin/pages/vs-pro.php:18
+msgid "Premium"
+msgstr ""
+
+#. translators: %d: number of free demos.
+#: inc/admin/pages/quick-start.php:132
+#, php-format
+msgid "Browse all %d free demos"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:144
+msgid "Browse the free demos"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:160
+msgid "Edit your site with AI"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:161
+msgid "Connect Claude or ChatGPT to your site with the free WPZOOM AI Connect plugin, then just ask. It asks before it changes anything."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:163
+msgid "Switch my site to a darker color palette."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:164
+msgid "Replace the demo text on my homepage with copy for my bakery."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:165
+msgid "Add a team section to my About page."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:168
+msgid "Install AI Connect"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:169
+msgid "Activate AI Connect"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:170
+msgid "Open AI Connect"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:171
+msgid "Installing AI Connect…"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:173
+msgid "Done. Opening AI Connect…"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:174
+msgid "That did not work:"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:175
+msgid "Install it from WordPress instead"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:176
+msgid "WPZOOM AI Connect needs WordPress 6.9 or newer."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:177
+msgid "You are not allowed to install plugins on this site."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:178
+msgid "You are not allowed to activate plugins on this site."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:179
+msgid "WordPress could not write the plugin files here."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:180
+msgid "Works with"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:181
+msgid "Learn more about AI Connect"
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:182
+msgid "AI features need WordPress 6.9 or newer."
+msgstr ""
+
+#: inc/admin/pages/quick-start.php:188
 msgid "Customize & Configure"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:42
+#: inc/admin/pages/quick-start.php:197
 #: inc/customizer/footer-builder/class-inspiro-lite-footer-builder.php:48
 #: inc/customizer/header-builder/class-inspiro-lite-header-builder.php:51
 msgid "Site Logo"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:45
+#: inc/admin/pages/quick-start.php:200
 msgid "Add a logo image in the Site Identity section via Customizer, and it will appear neatly in your website’s header."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:60
+#: inc/admin/pages/quick-start.php:217
 msgid "Portfolio"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:63
+#: inc/admin/pages/quick-start.php:220
 msgid "Quickly create a Portfolio section on your site using the free version of the WPZOOM Portfolio plugin available to everyone."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:69
+#: inc/admin/pages/quick-start.php:226
 msgid "Add new post"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:74
+#: inc/admin/pages/quick-start.php:231
 msgid "Install Portfolio"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:77
+#: inc/admin/pages/quick-start.php:234
 msgid "https://www.wpzoom.com/documentation/inspiro-lite/inspiro-lite-how-to-create-a-portfolio-section/"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:79
-#: inc/admin/pages/quick-start.php:161
+#: inc/admin/pages/quick-start.php:236
+#: inc/admin/pages/quick-start.php:318
 #: inc/admin/pages/support.php:31
 msgid "Documentation"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:90
+#: inc/admin/pages/quick-start.php:247
 msgid "Quick Links"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:97
+#: inc/admin/pages/quick-start.php:254
 msgid "Theme Documentation"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:105
+#: inc/admin/pages/quick-start.php:262
 #: inc/admin/pages/support.php:34
 msgid "Support Forum"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:112
+#: inc/admin/pages/quick-start.php:269
 msgid "Join our Facebook group"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:122
+#: inc/admin/pages/quick-start.php:279
 #: inc/customizer/class-inspiro-customizer.php:318
 msgid "Upgrade to Inspiro Premium"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:128
+#: inc/admin/pages/quick-start.php:285
 #: inc/classes/class-inspiro-notice-review.php:106
 msgid "Leave a Review"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:149
+#: inc/admin/pages/quick-start.php:306
 msgid "Demo Content"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:152
+#: inc/admin/pages/quick-start.php:309
 msgid "Importing demo data is the easiest way to set up your theme, so you can edit everything quickly without building content manually."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:157
+#: inc/admin/pages/quick-start.php:314
 #: inc/classes/class-inspiro-custom-wp-admin-menu.php:112
 #: inc/classes/class-inspiro-custom-wp-admin-menu.php:113
 msgid "Import Demo"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:174
+#: inc/admin/pages/quick-start.php:331
 #: inc/customizer/configs/colors/class-inspiro-color-header-config.php:148
 #: inc/customizer/configs/header/class-inspiro-header-area-config.php:43
 msgid "Header"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:177
+#: inc/admin/pages/quick-start.php:334
 msgid "Configure your Header settings to suit your theme. Adjust menus, logos, and other elements for a polished, branded look."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:195
+#: inc/admin/pages/quick-start.php:352
 #: inc/customizer/configs/colors/class-inspiro-color-footer-config.php:95
 #: inc/customizer/configs/footer/class-inspiro-footer-widget-areas-config.php:40
 #: template-parts/footer/footer-widgets.php:26
 msgid "Footer"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:198
+#: inc/admin/pages/quick-start.php:355
 msgid "Use the Footer settings to personalize your theme’s layout. Add widgets in the Widgets section to enhance your site’s footer."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:213
+#: inc/admin/pages/quick-start.php:370
 #: inc/customizer/footer-builder/class-inspiro-lite-footer-builder.php:225
 #: inc/customizer/header-builder/class-inspiro-lite-header-builder.php:218
 msgid "Colors"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:216
+#: inc/admin/pages/quick-start.php:373
 msgid "Align your site with your brand by setting up global colors. Customize the background, text, and link colors for consistency."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:233
+#: inc/admin/pages/quick-start.php:390
 msgid "Fonts"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:236
+#: inc/admin/pages/quick-start.php:393
 msgid "Reflect your brand’s style by customizing global fonts. Select font families, sizes, and weights for a cohesive, professional look."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:265
+#: inc/admin/pages/quick-start.php:422
 #: inc/admin/pages/vs-pro.php:367
 msgid "Discover Inspiro Premium!"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:274
-#: inc/admin/pages/quick-start.php:389
+#: inc/admin/pages/quick-start.php:431
+#: inc/admin/pages/quick-start.php:546
 #: inc/admin/pages/vs-pro.php:376
 msgid "50+ Starter Sites"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:281
+#: inc/admin/pages/quick-start.php:438
 #: inc/admin/pages/vs-pro.php:383
 msgid "Portfolio with Video Integration"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:288
+#: inc/admin/pages/quick-start.php:445
 #: inc/admin/pages/vs-pro.php:390
 msgid "Video Slideshow"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:295
+#: inc/admin/pages/quick-start.php:452
 #: inc/admin/pages/vs-pro.php:397
 msgid "Video Backgrounds"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:302
+#: inc/admin/pages/quick-start.php:459
 #: inc/admin/pages/vs-pro.php:404
 msgid "Advanced WooCommerce Integration"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:309
-#: inc/admin/pages/quick-start.php:609
+#: inc/admin/pages/quick-start.php:466
+#: inc/admin/pages/quick-start.php:766
 #: inc/admin/pages/vs-pro.php:101
 #: inc/admin/pages/vs-pro.php:411
 msgid "Video Background on Hover"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:316
+#: inc/admin/pages/quick-start.php:473
 #: inc/admin/pages/vs-pro.php:418
 msgid "Custom Elementor Widgets"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:323
+#: inc/admin/pages/quick-start.php:480
 #: inc/admin/pages/vs-pro.php:425
 msgid "...and much more"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:334
-#: inc/admin/pages/quick-start.php:715
+#: inc/admin/pages/quick-start.php:491
+#: inc/admin/pages/quick-start.php:872
 #: inc/admin/pages/vs-pro.php:436
 msgid "View Starter Sites &rarr;"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:342
+#: inc/admin/pages/quick-start.php:499
 msgid "Premium Features"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:347
-#: inc/admin/pages/quick-start.php:365
-#: inc/admin/pages/quick-start.php:380
-#: inc/admin/pages/quick-start.php:398
-#: inc/admin/pages/quick-start.php:414
-#: inc/admin/pages/quick-start.php:438
-#: inc/admin/pages/quick-start.php:456
-#: inc/admin/pages/quick-start.php:474
-#: inc/admin/pages/quick-start.php:492
-#: inc/admin/pages/quick-start.php:513
-#: inc/admin/pages/quick-start.php:530
-#: inc/admin/pages/quick-start.php:547
-#: inc/admin/pages/quick-start.php:563
-#: inc/admin/pages/quick-start.php:585
-#: inc/admin/pages/quick-start.php:601
-#: inc/admin/pages/quick-start.php:618
-#: inc/admin/pages/quick-start.php:634
-#: inc/admin/pages/quick-start.php:656
-#: inc/admin/pages/quick-start.php:673
-#: inc/admin/pages/quick-start.php:691
+#: inc/admin/pages/quick-start.php:504
+#: inc/admin/pages/quick-start.php:522
+#: inc/admin/pages/quick-start.php:537
+#: inc/admin/pages/quick-start.php:555
+#: inc/admin/pages/quick-start.php:571
+#: inc/admin/pages/quick-start.php:595
+#: inc/admin/pages/quick-start.php:613
+#: inc/admin/pages/quick-start.php:631
+#: inc/admin/pages/quick-start.php:649
+#: inc/admin/pages/quick-start.php:670
+#: inc/admin/pages/quick-start.php:687
+#: inc/admin/pages/quick-start.php:704
+#: inc/admin/pages/quick-start.php:720
+#: inc/admin/pages/quick-start.php:742
+#: inc/admin/pages/quick-start.php:758
+#: inc/admin/pages/quick-start.php:775
+#: inc/admin/pages/quick-start.php:791
+#: inc/admin/pages/quick-start.php:813
+#: inc/admin/pages/quick-start.php:830
+#: inc/admin/pages/quick-start.php:848
 #: inc/customizer/configs/footer/class-inspiro-footer-widget-areas-config.php:123
 #: inc/customizer/configs/header/class-inspiro-header-area-config.php:186
 msgid "PRO"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:356
+#: inc/admin/pages/quick-start.php:513
 msgid "Advanced Slideshow"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:359
+#: inc/admin/pages/quick-start.php:516
 msgid "Create a fully working slideshow with videos from YouTube or Vimeo, plus mobile video options, popups, and more."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:371
+#: inc/admin/pages/quick-start.php:528
 msgid "Custom Elementor Modules"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:374
+#: inc/admin/pages/quick-start.php:531
 msgid "Enhance your site with exclusive Elementor modules like Portfolio Showcase and Slideshow widgets for a dynamic experience."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:392
+#: inc/admin/pages/quick-start.php:549
 msgid "Import demos quickly with the built-in demo importer, featuring beautiful templates for business or portfolio websites."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:405
+#: inc/admin/pages/quick-start.php:562
 msgid "Theme Options Panel"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:408
+#: inc/admin/pages/quick-start.php:565
 msgid "Configure various features and functionalities of the theme through the Theme Options panel to suit your needs."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:429
+#: inc/admin/pages/quick-start.php:586
 msgid "Advanced Customization"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:432
+#: inc/admin/pages/quick-start.php:589
 msgid "Easily change the theme’s colors and fonts for each element without custom CSS, ensuring a seamless design process."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:447
+#: inc/admin/pages/quick-start.php:604
 #: inc/admin/pages/vs-pro.php:139
 msgid "Header Builder"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:447
-#: inc/admin/pages/quick-start.php:465
-#: inc/admin/pages/quick-start.php:499
+#: inc/admin/pages/quick-start.php:604
+#: inc/admin/pages/quick-start.php:622
+#: inc/admin/pages/quick-start.php:656
 #: inc/admin/pages/vs-pro.php:62
 #: inc/admin/pages/vs-pro.php:82
 #: inc/admin/pages/vs-pro.php:139
@@ -708,133 +897,133 @@ msgstr ""
 msgid "NEW"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:450
+#: inc/admin/pages/quick-start.php:607
 msgid "Select from 6 unique Header Styles to customize your website’s header or use the new built-in header builder to design your own header."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:465
+#: inc/admin/pages/quick-start.php:622
 #: inc/admin/pages/vs-pro.php:157
 msgid "Footer Builder"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:468
+#: inc/admin/pages/quick-start.php:625
 msgid "Build custom footers with drag-and-drop modules, flexible column layouts, and per-device control directly in the Customizer."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:483
+#: inc/admin/pages/quick-start.php:640
 msgid "Multiple Footer Layouts"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:486
+#: inc/admin/pages/quick-start.php:643
 msgid "Pick from 9 Footer Layouts to create a flexible and tailored footer that matches your site’s overall style."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:499
+#: inc/admin/pages/quick-start.php:656
 msgid "Movies & TV Shows Module"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:502
+#: inc/admin/pages/quick-start.php:659
 msgid "Create a rich movies and TV shows catalog with dedicated Shows, Seasons, and Episodes content types for entertainment websites."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:508
+#: inc/admin/pages/quick-start.php:665
 msgid "Portfolio Premium Features"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:521
+#: inc/admin/pages/quick-start.php:678
 msgid "Multiple Portfolio Templates"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:524
+#: inc/admin/pages/quick-start.php:681
 msgid "Display your work using multiple portfolio layouts including grid, masonry, and other presentation styles tailored to creative sites."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:538
+#: inc/admin/pages/quick-start.php:695
 msgid "Category Filtering Effects"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:541
+#: inc/admin/pages/quick-start.php:698
 msgid "Help visitors browse faster with category-based portfolio filtering and smooth transitions between portfolio groups."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:554
+#: inc/admin/pages/quick-start.php:711
 msgid "Video Support with Popup"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:557
+#: inc/admin/pages/quick-start.php:714
 msgid "Open portfolio videos in an elegant popup and showcase video-based work without sending visitors away from the gallery."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:571
+#: inc/admin/pages/quick-start.php:728
 msgid "Video Thumbnail Previews"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:574
+#: inc/admin/pages/quick-start.php:731
 msgid "Use dedicated video thumbnails to make motion projects stand out visually before visitors even open the portfolio item."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:580
+#: inc/admin/pages/quick-start.php:737
 msgid "Video Premium Features"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:592
+#: inc/admin/pages/quick-start.php:749
 msgid "Advanced Video Embeds"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:595
+#: inc/admin/pages/quick-start.php:752
 msgid "Embed videos from YouTube, Vimeo, or self-hosted files with a polished player that fits seamlessly into your site design."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:612
+#: inc/admin/pages/quick-start.php:769
 msgid "Assign a video preview to portfolio items so motion starts playing on hover and instantly brings your projects to life."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:625
+#: inc/admin/pages/quick-start.php:782
 msgid "Video Lightbox with Direct Link"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:628
+#: inc/admin/pages/quick-start.php:785
 msgid "Open videos in a lightbox and share direct links that launch the popup immediately, ideal for campaigns and portfolio presentations."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:642
+#: inc/admin/pages/quick-start.php:799
 #: inc/admin/pages/vs-pro.php:231
 msgid "Video Headers in Posts, Pages & Portfolio"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:645
+#: inc/admin/pages/quick-start.php:802
 msgid "Add striking video headers to posts, pages, and portfolio entries using YouTube, Vimeo, or self-hosted sources for more immersive storytelling."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:651
+#: inc/admin/pages/quick-start.php:808
 msgid "WooCommerce Premium Features"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:664
+#: inc/admin/pages/quick-start.php:821
 msgid "Shopping Cart Icon"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:667
+#: inc/admin/pages/quick-start.php:824
 msgid "Add a shopping cart icon to the header so customers can quickly review their cart and move to checkout from any page."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:682
+#: inc/admin/pages/quick-start.php:839
 msgid "Woo Customizer Options"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:685
+#: inc/admin/pages/quick-start.php:842
 msgid "Fine-tune your shop and product pages from the Customizer with premium WooCommerce layout and styling options."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:698
+#: inc/admin/pages/quick-start.php:855
 msgid "Quick View"
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:701
+#: inc/admin/pages/quick-start.php:858
 msgid "Let shoppers preview product details and images in a popup without leaving the catalog, making browsing faster and smoother."
 msgstr ""
 
-#: inc/admin/pages/quick-start.php:708
+#: inc/admin/pages/quick-start.php:865
 msgid "https://www.wpzoom.com/themes/inspiro-lite/upgrade/?utm_source=wpadmin&utm_medium=about-inspiro-page&utm_campaign=upgrade-table"
 msgstr ""
 
@@ -858,48 +1047,36 @@ msgstr ""
 msgid "To help you get started with Inspiro, we’re sharing tips and tricks to ensure the best experience while building your website."
 msgstr ""
 
-#: inc/admin/pages/support.php:61
+#: inc/admin/pages/support.php:60
 msgid "Email"
 msgstr ""
 
-#: inc/admin/pages/support.php:64
+#: inc/admin/pages/support.php:63
 msgid "Subscribe"
 msgstr ""
 
-#: inc/admin/pages/support.php:68
-msgid "Loading..."
-msgstr ""
-
-#: inc/admin/pages/support.php:75
-msgid "Thank you!"
-msgstr ""
-
 #: inc/admin/pages/support.php:76
-msgid "You have successfully joined our subscriber list."
-msgstr ""
-
-#: inc/admin/pages/support.php:101
 msgid "PREMIUM SUPPORT"
 msgstr ""
 
-#: inc/admin/pages/support.php:109
+#: inc/admin/pages/support.php:84
 msgid "Support Desk"
 msgstr ""
 
-#: inc/admin/pages/support.php:112
+#: inc/admin/pages/support.php:87
 msgid "Have questions or need help setting up your theme?"
 msgstr ""
 
-#: inc/admin/pages/support.php:117
+#: inc/admin/pages/support.php:92
 #, php-format
 msgid "You can receive access to direct support from our team by purchasing the <a href=\"%1$s\" target=\"_blank\">Premium</a> version of the theme or the <a href=\"%2$s\" target=\"_blank\">Premium Support service</a>."
 msgstr ""
 
-#: inc/admin/pages/support.php:124
+#: inc/admin/pages/support.php:99
 msgid "Get Inspiro Premium"
 msgstr ""
 
-#: inc/admin/pages/support.php:127
+#: inc/admin/pages/support.php:102
 msgid "Get Premium Support"
 msgstr ""
 
@@ -959,10 +1136,6 @@ msgstr ""
 
 #: inc/admin/pages/vs-pro.php:17
 msgid "Lite"
-msgstr ""
-
-#: inc/admin/pages/vs-pro.php:18
-msgid "Premium"
 msgstr ""
 
 #: inc/admin/pages/vs-pro.php:23
@@ -1144,7 +1317,9 @@ msgstr ""
 
 #: inc/classes/class-inspiro-after-setup-theme.php:115
 #: inc/customizer/configs/typography/class-inspiro-typo-main-menu-config.php:103
-#: inc/starter-content.php:823
+#: inc/starter-content/agency.php:563
+#: inc/starter-content/blog.php:249
+#: inc/starter-content/video.php:542
 msgid "Main Menu"
 msgstr ""
 
@@ -1164,11 +1339,11 @@ msgstr ""
 msgid "Install Plugins"
 msgstr ""
 
-#: inc/classes/class-inspiro-enqueue-scripts.php:98
+#: inc/classes/class-inspiro-enqueue-scripts.php:132
 msgid "Installing..."
 msgstr ""
 
-#: inc/classes/class-inspiro-enqueue-scripts.php:99
+#: inc/classes/class-inspiro-enqueue-scripts.php:133
 msgid "Redirecting..."
 msgstr ""
 
@@ -1269,43 +1444,63 @@ msgstr ""
 msgid "Cheatin&#8217; huh?"
 msgstr ""
 
-#: inc/classes/class-inspiro-starter-content-notice.php:93
-#: inc/classes/class-inspiro-starter-content-notice.php:141
+#: inc/classes/class-inspiro-starter-content-notice.php:188
+#: inc/classes/class-inspiro-starter-content-notice.php:236
 msgid "Inspiro Starter Content"
 msgstr ""
 
-#: inc/classes/class-inspiro-starter-content-notice.php:94
-#: inc/classes/class-inspiro-starter-content-notice.php:142
+#: inc/classes/class-inspiro-starter-content-notice.php:189
+#: inc/classes/class-inspiro-starter-content-notice.php:237
 msgid "We've added some starter pages to help you get going quickly."
 msgstr ""
 
-#: inc/classes/class-inspiro-starter-content-notice.php:143
+#: inc/classes/class-inspiro-starter-content-notice.php:238
 msgid "Keep the starter content"
 msgstr ""
 
-#: inc/classes/class-inspiro-starter-content-notice.php:144
-#: inc/classes/class-inspiro-starter-content-notice.php:283
+#: inc/classes/class-inspiro-starter-content-notice.php:239
+#: inc/classes/class-inspiro-starter-content-notice.php:450
 msgid "Start with a clean slate"
 msgstr ""
 
-#: inc/classes/class-inspiro-starter-content-notice.php:145
+#: inc/classes/class-inspiro-starter-content-notice.php:240
 msgid "Don't worry - you can import fully working demos from the Dashboard"
 msgstr ""
 
-#: inc/classes/class-inspiro-starter-content-notice.php:280
-msgid "Keep these helpful pages"
+#: inc/classes/class-inspiro-starter-content-notice.php:242
+msgid "Switching starter content…"
 msgstr ""
 
-#: inc/classes/class-inspiro-starter-content-notice.php:286
-msgid "Import Demos"
+#: inc/classes/class-inspiro-starter-content-notice.php:284
+msgid "You are not allowed to do this."
 msgstr ""
 
 #: inc/classes/class-inspiro-starter-content-notice.php:291
+msgid "Unknown starter content set."
+msgstr ""
+
+#: inc/classes/class-inspiro-starter-content-notice.php:295
+msgid "Starter content can only be switched before the first publish. Use the demo importer instead."
+msgstr ""
+
+#: inc/classes/class-inspiro-starter-content-notice.php:423
+msgid "Pick a starting point. You can change it until you publish."
+msgstr ""
+
+#: inc/classes/class-inspiro-starter-content-notice.php:447
+msgid "Keep these helpful pages"
+msgstr ""
+
+#: inc/classes/class-inspiro-starter-content-notice.php:453
+msgid "Import Demos"
+msgstr ""
+
+#: inc/classes/class-inspiro-starter-content-notice.php:458
 #, php-format
 msgid "Don't worry - you can import fully working demos from the %s."
 msgstr ""
 
-#: inc/classes/class-inspiro-starter-content-notice.php:292
+#: inc/classes/class-inspiro-starter-content-notice.php:459
 msgid "Dashboard"
 msgstr ""
 
@@ -1329,61 +1524,71 @@ msgstr ""
 msgid "Help us improve Inspiro Lite"
 msgstr ""
 
-#: inc/classes/class-inspiro-theme-upgrader.php:123
+#. translators: %s: Name of the theme that was just installed.
+#: inc/classes/class-inspiro-theme-upgrader.php:90
+#, php-format
+msgid "%s is not the upgrade for the Inspiro theme you are using."
+msgstr ""
+
+#: inc/classes/class-inspiro-theme-upgrader.php:91
+msgid "It is a separate theme: if you activate it, your current Customizer settings, header, footer and homepage layout will not carry over. The direct upgrade that keeps your settings is Inspiro Premium."
+msgstr ""
+
+#: inc/classes/class-inspiro-theme-upgrader.php:183
 msgid "Migrate the Customizer settings to Inspiro Premium"
 msgstr ""
 
 #. translators: %s: New slide title
-#: inc/classes/class-inspiro-theme-upgrader.php:125
+#: inc/classes/class-inspiro-theme-upgrader.php:185
 #, php-format
 msgid "Setup a new slider item with title: <strong>%s</strong>"
 msgstr ""
 
-#: inc/classes/class-inspiro-theme-upgrader.php:126
+#: inc/classes/class-inspiro-theme-upgrader.php:186
 msgid "Something went wrong to create a new slider item!"
 msgstr ""
 
-#: inc/classes/class-inspiro-theme-upgrader.php:127
+#: inc/classes/class-inspiro-theme-upgrader.php:187
 msgid "Create temporary custom post type Slider"
 msgstr ""
 
-#: inc/classes/class-inspiro-theme-upgrader.php:158
+#: inc/classes/class-inspiro-theme-upgrader.php:218
 msgid "Click the \"Replace active with uploaded\" button below to complete the installation"
 msgstr ""
 
 #. translators: %1$s: Documentation URL. %2$s: Link title.
-#: inc/classes/class-inspiro-theme-upgrader.php:160
+#: inc/classes/class-inspiro-theme-upgrader.php:220
 msgid "Note:"
 msgstr ""
 
 #. translators: %1$s: Documentation URL. %2$s: Link title.
-#: inc/classes/class-inspiro-theme-upgrader.php:160
+#: inc/classes/class-inspiro-theme-upgrader.php:220
 #, php-format
 msgid "If you're having issues with your front page or the hero area after the upgrade, make sure to check the theme <a href=\"%1$s\" target=\"_blank\" title=\"%2$s\">documentation</a> for setup instructions."
 msgstr ""
 
 #. translators: %1$s: Documentation URL. %2$s: Link title.
-#: inc/classes/class-inspiro-theme-upgrader.php:160
+#: inc/classes/class-inspiro-theme-upgrader.php:220
 msgid "Open the Documentation"
 msgstr ""
 
-#: inc/classes/class-inspiro-theme-upgrader.php:191
+#: inc/classes/class-inspiro-theme-upgrader.php:251
 msgid "Migrate settings for following blog site:"
 msgstr ""
 
-#: inc/classes/class-inspiro-theme-upgrader.php:193
+#: inc/classes/class-inspiro-theme-upgrader.php:253
 msgid "Blogname"
 msgstr ""
 
-#: inc/classes/class-inspiro-theme-upgrader.php:193
+#: inc/classes/class-inspiro-theme-upgrader.php:253
 msgid "Site URL"
 msgstr ""
 
-#: inc/classes/class-inspiro-theme-upgrader.php:193
+#: inc/classes/class-inspiro-theme-upgrader.php:253
 msgid "Able to migrate"
 msgstr ""
 
-#: inc/classes/class-inspiro-theme-upgrader.php:921
+#: inc/classes/class-inspiro-theme-upgrader.php:982
 msgid "Hero Area is disabled in customizer settings."
 msgstr ""
 
@@ -1804,57 +2009,68 @@ msgstr ""
 msgid "Next step &rarr;"
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:178
+#: inc/classes/inspiro-customizer-guided-tour.php:180
+msgid "Choose your starter content"
+msgstr ""
+
+#. translators: 1: paragraph break, 2: opening link tag to the demo importer, 3: closing link tag.
+#: inc/classes/inspiro-customizer-guided-tour.php:183
+#, php-format
+msgid "We added a few starter pages so your site is not empty: a home page, About, Contact and some posts, all built with regular blocks. Open this section to switch to a different starting point, like a video hero or a simple blog.%1$sNeed a complete site instead? The %2$sStarter Sites importer%3$s installs full demos with every page, image and plugin, ready to edit.%1$sReady? Let's take a quick tour of the Customizer."
+msgstr ""
+
+#: inc/classes/inspiro-customizer-guided-tour.php:188
+#: inc/classes/inspiro-customizer-guided-tour.php:197
+msgid "Take the tour"
+msgstr ""
+
+#: inc/classes/inspiro-customizer-guided-tour.php:195
 msgid "Customize Inspiro"
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:179
+#: inc/classes/inspiro-customizer-guided-tour.php:196
 #, php-format
 msgid "Here you can control the overall look and feel of your website.%sAre you ready? Let's start the tour!"
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:180
-msgid "Take the tour"
-msgstr ""
-
-#: inc/classes/inspiro-customizer-guided-tour.php:184
+#: inc/classes/inspiro-customizer-guided-tour.php:205
 msgid "1. Customize your Site Identity"
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:185
+#: inc/classes/inspiro-customizer-guided-tour.php:206
 msgid "Click on the Site Identity section to upload your custom logo image or change the Site Title."
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:189
+#: inc/classes/inspiro-customizer-guided-tour.php:210
 msgid "2. Customize Colors"
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:190
+#: inc/classes/inspiro-customizer-guided-tour.php:211
 msgid "Change the color scheme of theme, accent color or individual colors."
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:194
+#: inc/classes/inspiro-customizer-guided-tour.php:215
 msgid "3. Customize Fonts"
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:195
+#: inc/classes/inspiro-customizer-guided-tour.php:216
 msgid "From this section you can easily change the global fonts in your theme or customize individual elements."
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:199
+#: inc/classes/inspiro-customizer-guided-tour.php:220
 msgid "4. Customize Footer"
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:200
+#: inc/classes/inspiro-customizer-guided-tour.php:221
 msgid "Need to change the default copyright text or add additional links? You can do it here!"
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:205
+#: inc/classes/inspiro-customizer-guided-tour.php:226
 #, php-format
 msgid "All set! Remember to %1$sSave & publish%2$s your changes when you're done.%3$sYou can return to your dashboard by clicking the X in the top left corner."
 msgstr ""
 
-#: inc/classes/inspiro-customizer-guided-tour.php:207
+#: inc/classes/inspiro-customizer-guided-tour.php:228
 msgid "Done"
 msgstr ""
 
@@ -1955,84 +2171,84 @@ msgid "Widget area for \"Instagram widget by WPZOOM\"."
 msgstr ""
 
 #. translators: %s: Post title.
-#: inc/common-functions.php:213
+#: inc/common-functions.php:228
 #: template-parts/post/content-audio.php:49
 #: template-parts/post/content-gallery.php:36
 #: template-parts/post/content-image.php:28
 #: template-parts/post/content-video.php:49
-#: template-parts/post/content.php:37
+#: template-parts/post/content.php:44
 #, php-format
 msgid "Read more<span class=\"screen-reader-text\"> \"%s\"</span>"
 msgstr ""
 
 #. translators: %1$s: Comment date %2$s: Comment time
-#: inc/common-functions.php:348
+#: inc/common-functions.php:361
 #, php-format
 msgid "%1$s @ %2$s"
 msgstr ""
 
-#: inc/common-functions.php:358
+#: inc/common-functions.php:371
 msgid "Reply"
 msgstr ""
 
-#: inc/common-functions.php:364
+#: inc/common-functions.php:377
 msgid "Edit"
 msgstr ""
 
-#: inc/common-functions.php:372
+#: inc/common-functions.php:385
 msgid "Your comment is awaiting moderation."
 msgstr ""
 
-#: inc/common-functions.php:386
+#: inc/common-functions.php:399
 msgid "Pingback:"
 msgstr ""
 
-#: inc/common-functions.php:386
+#: inc/common-functions.php:399
 msgid "(Edit)"
 msgstr ""
 
-#: inc/common-functions.php:679
+#: inc/common-functions.php:692
 #, php-format
 msgid "%d day"
 msgid_plural "%d days"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/common-functions.php:680
+#: inc/common-functions.php:693
 msgid "hour"
 msgid_plural "hours"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/common-functions.php:683
+#: inc/common-functions.php:696
 #, php-format
 msgid "%d hour"
 msgid_plural "%d hours"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/common-functions.php:684
+#: inc/common-functions.php:697
 msgid "minute"
 msgid_plural "minutes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/common-functions.php:686
+#: inc/common-functions.php:699
 #, php-format
 msgid "%d minute"
 msgid_plural "%d minutes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: inc/common-functions.php:688
+#: inc/common-functions.php:701
 msgid "Less than a minute"
 msgstr ""
 
-#: inc/common-functions.php:773
+#: inc/common-functions.php:786
 msgid "Using Theme Patterns"
 msgstr ""
 
-#: inc/common-functions.php:774
+#: inc/common-functions.php:787
 msgid "Theme patterns (marked with a lock icon) are included with the Inspiro theme. To use them, open any page in the editor, click the + inserter, and search for the pattern name. Once inserted, you can fully customize it. Theme patterns cannot be edited here directly to ensure they are preserved during theme updates."
 msgstr ""
 
@@ -2071,11 +2287,11 @@ msgstr ""
 msgid "Sidebar on the right"
 msgstr ""
 
-#: inc/customizer-functions.php:226
+#: inc/customizer-functions.php:273
 msgid " (cropped)"
 msgstr ""
 
-#: inc/customizer-functions.php:238
+#: inc/customizer-functions.php:285
 msgid "Full Size (Original)"
 msgstr ""
 
@@ -2127,6 +2343,18 @@ msgstr ""
 msgid "Grid view"
 msgstr ""
 
+#: inc/customizer/configs/blog-post/class-inspiro-blog-layout-config.php:85
+msgid "Grid columns"
+msgstr ""
+
+#: inc/customizer/configs/blog-post/class-inspiro-blog-layout-config.php:88
+msgid "2 columns"
+msgstr ""
+
+#: inc/customizer/configs/blog-post/class-inspiro-blog-layout-config.php:89
+msgid "3 columns"
+msgstr ""
+
 #: inc/customizer/configs/blog-post/class-inspiro-blog-post-panel-config.php:33
 #: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:31
 msgid "Blog Post Options"
@@ -2146,7 +2374,7 @@ msgid "Show Excerpt"
 msgstr ""
 
 #: inc/customizer/configs/blog-post/class-inspiro-blog-text-align-config.php:113
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:148
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:156
 msgid "Featured Image Size"
 msgstr ""
 
@@ -2164,73 +2392,81 @@ msgstr ""
 msgid "Single Post"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:108
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:116
 msgid "Content to Display in Archive Pages"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:112
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:120
 msgid "Excerpt"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:113
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:121
 msgid "Full Content"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:114
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:122
 msgid "None"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:123
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:131
 msgid "Display the Featured Image in the Header"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:126
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:134
 msgid "Choose if you want to show the Featured Image in the header"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:133
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:141
 msgid "Featured Image Position"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:134
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:142
 msgid "Choose where the Featured Image appears on single posts."
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:138
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:146
 msgid "In the Header (background)"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:139
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:147
 msgid "Above the Title"
 msgstr ""
 
 #. translators: %s: link to regenerate thumbnails documentation
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:154
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:162
 #, php-format
 msgid "Image size used when the Featured Image is shown above the title. If images don't appear correctly cropped, you may need to %s."
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:155
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:163
 msgid "regenerate thumbnails"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:164
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:172
 msgid "Display the Previous Post Banner"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:167
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:175
 msgid "Show the large banner with the previous post's featured image at the bottom of single posts."
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:175
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:182
+msgid "Display the Author Bio"
+msgstr ""
+
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:185
+msgid "Show the author's Biographical Info (Users > Profile) in the author box below single posts."
+msgstr ""
+
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:193
 msgid "⚙️ You can control every detail in your theme with Inspiro Premium!"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:176
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:194
 msgid "Unlock all customization and post options by upgrading to the Premium version of the theme. Disable specific elements and features, customize colors, fonts, header, footer & much more!"
 msgstr ""
 
-#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:177
+#: inc/customizer/configs/blog-post/class-inspiro-post-options-config.php:195
 msgid "👉 Unlock all options and features"
 msgstr ""
 
@@ -2328,7 +2564,7 @@ msgid "Heading H6"
 msgstr ""
 
 #: inc/customizer/configs/colors/class-inspiro-color-header-config.php:160
-#: inc/customizer/configs/logo/class-inspiro-custom-logo-text-config.php:51
+#: inc/customizer/configs/logo/class-inspiro-custom-logo-text-config.php:59
 msgid "Custom Logo Text"
 msgstr ""
 
@@ -2462,6 +2698,13 @@ msgstr ""
 
 #: inc/customizer/configs/colors/class-inspiro-color-sidebar-widgets-config.php:122
 msgid "Widget Link"
+msgstr ""
+
+#. translators: Keep the {copyright}, {current-year} and {site-title} placeholders.
+#: inc/customizer/configs/footer/class-inspiro-footer-copyright-config.php:43
+#: inc/customizer/footer-builder/class-inspiro-lite-footer-builder.php:605
+#: template-parts/footer/site-info.php:13
+msgid "Copyright {copyright} {current-year} {site-title}"
 msgstr ""
 
 #: inc/customizer/configs/footer/class-inspiro-footer-copyright-config.php:55
@@ -2691,16 +2934,24 @@ msgstr ""
 msgid "Homepage Hero Area"
 msgstr ""
 
-#: inc/customizer/configs/logo/class-inspiro-custom-logo-text-config.php:52
+#: inc/customizer/configs/logo/class-inspiro-custom-logo-text-config.php:60
 msgid "You can enter a different title without changing the Site Title"
 msgstr ""
 
-#: inc/customizer/configs/logo/class-inspiro-custom-logo-text-config.php:61
+#: inc/customizer/configs/logo/class-inspiro-custom-logo-text-config.php:69
 msgid "Show Tagline"
 msgstr ""
 
-#: inc/customizer/configs/logo/class-inspiro-custom-logo-text-config.php:62
+#: inc/customizer/configs/logo/class-inspiro-custom-logo-text-config.php:70
 msgid "Display the site tagline below the logo or site title in the header."
+msgstr ""
+
+#: inc/customizer/configs/logo/class-inspiro-custom-logo-text-config.php:79
+msgid "Logo Width (px)"
+msgstr ""
+
+#: inc/customizer/configs/logo/class-inspiro-custom-logo-text-config.php:80
+msgid "Width of the logo image in the header. Set to 0 to use the default size."
 msgstr ""
 
 #: inc/customizer/configs/misc/class-inspiro-misc-config.php:31
@@ -3321,6 +3572,7 @@ msgid "Logo"
 msgstr ""
 
 #: inc/customizer/configs/typography/class-inspiro-typo-main-menu-config.php:33
+#: sidebar.php:34
 msgid "Menu"
 msgstr ""
 
@@ -3584,43 +3836,230 @@ msgstr ""
 msgid "No starter content found to delete."
 msgstr ""
 
-#: inc/starter-content.php:54
+#: inc/starter-content.php:30
+msgctxt "Starter content set"
+msgid "Creative Agency"
+msgstr ""
+
+#: inc/starter-content.php:31
+msgid "Still-image hero, services, projects and a team. The design from the theme preview."
+msgstr ""
+
+#: inc/starter-content.php:35
+msgctxt "Starter content set"
+msgid "Video Hero"
+msgstr ""
+
+#: inc/starter-content.php:36
+msgid "Full-screen video header with a short intro, services and your latest posts."
+msgstr ""
+
+#: inc/starter-content.php:40
+msgctxt "Starter content set"
+msgid "Personal Blog"
+msgstr ""
+
+#: inc/starter-content.php:41
+msgid "No hero. Your latest posts with a sidebar, plus About and Contact pages."
+msgstr ""
+
+#: inc/starter-content.php:45
+msgctxt "Starter content set"
+msgid "Magazine"
+msgstr ""
+
+#: inc/starter-content.php:46
+msgid "No hero. Your posts in a full-width three-column grid, plus About and Contact pages."
+msgstr ""
+
+#: inc/starter-content/agency.php:540
+#: inc/starter-content/video.php:519
 msgctxt "Theme starter content"
 msgid "Homepage"
 msgstr ""
 
-#: inc/starter-content.php:517
+#: inc/starter-content/blog.php:104
+msgctxt "Theme starter content"
+msgid "What I learned shooting a music video in one night"
+msgstr ""
+
+#: inc/starter-content/blog.php:105
+#: inc/starter-content/studio-pages.php:602
+msgctxt "Theme starter content"
+msgid "Twelve hours, one location, no second chances. Notes from a shoot that almost went sideways."
+msgstr ""
+
+#: inc/starter-content/blog.php:114
+msgctxt "Theme starter content"
+msgid "A beginner's guide to natural light"
+msgstr ""
+
+#: inc/starter-content/blog.php:115
+msgctxt "Theme starter content"
+msgid "Windows, white walls and a cheap reflector will carry you further than a lighting kit you don't understand yet."
+msgstr ""
+
+#: inc/starter-content/blog.php:124
+msgctxt "Theme starter content"
+msgid "Why I switched to prime lenses"
+msgstr ""
+
+#: inc/starter-content/blog.php:125
+msgctxt "Theme starter content"
+msgid "Zooms are convenient. Primes made me move my feet, and the footage got better."
+msgstr ""
+
+#: inc/starter-content/blog.php:134
+msgctxt "Theme starter content"
+msgid "Packing list for a three-day documentary shoot"
+msgstr ""
+
+#: inc/starter-content/blog.php:135
+msgctxt "Theme starter content"
+msgid "Everything that goes in the bag, what stays home, and the two things I always forget."
+msgstr ""
+
+#: inc/starter-content/blog.php:144
+msgctxt "Theme starter content"
+msgid "The quiet hour before a shoot"
+msgstr ""
+
+#: inc/starter-content/blog.php:145
+msgctxt "Theme starter content"
+msgid "The best part of the day happens before anyone else arrives."
+msgstr ""
+
+#: inc/starter-content/blog.php:195
+#: inc/starter-content/studio-pages.php:636
 msgctxt "Theme starter content"
 msgid "About"
 msgstr ""
 
-#: inc/starter-content.php:595
-msgid "\"Best Film\""
-msgstr ""
-
-#: inc/starter-content.php:595
-#: inc/starter-content.php:613
-#: inc/starter-content.php:631
-msgid "Winner"
-msgstr ""
-
-#: inc/starter-content.php:613
-msgid "\"New Film Festival\""
-msgstr ""
-
-#: inc/starter-content.php:631
-msgid "\"Best Short\""
-msgstr ""
-
-#: inc/starter-content.php:646
-#: inc/starter-content.php:807
+#: inc/starter-content/blog.php:201
+#: inc/starter-content/blog.php:231
+#: inc/starter-content/studio-pages.php:666
+#: inc/starter-content/studio-pages.php:698
 msgctxt "Theme starter content"
 msgid "Contact"
 msgstr ""
 
-#: inc/starter-content.php:803
+#: inc/starter-content/blog.php:211
+#: inc/starter-content/studio-pages.php:686
+msgctxt "Theme starter content"
+msgid "On the dance floor"
+msgstr ""
+
+#: inc/starter-content/blog.php:215
+#: inc/starter-content/studio-pages.php:694
+msgctxt "Theme starter content"
+msgid "Camera operators"
+msgstr ""
+
+#: inc/starter-content/blog.php:219
+#: inc/starter-content/studio-pages.php:690
+msgctxt "Theme starter content"
+msgid "Film set"
+msgstr ""
+
+#: inc/starter-content/blog.php:223
+#: inc/starter-content/studio-pages.php:682
+msgctxt "Theme starter content"
+msgid "Gimbal"
+msgstr ""
+
+#: inc/starter-content/blog.php:227
 msgctxt "Theme starter content"
 msgid "Aerial Land"
+msgstr ""
+
+#: inc/starter-content/magazine.php:33
+msgctxt "Theme starter content"
+msgid "Stop looking at the monitor"
+msgstr ""
+
+#: inc/starter-content/magazine.php:34
+msgctxt "Theme starter content"
+msgid "The best thing I did for my directing was to hand the monitor to someone else."
+msgstr ""
+
+#: inc/starter-content/magazine.php:42
+msgctxt "Theme starter content"
+msgid "Why my first cut is always too long"
+msgstr ""
+
+#: inc/starter-content/magazine.php:43
+msgctxt "Theme starter content"
+msgid "Every edit starts at twice the length it should be. That is not a mistake, it is the method."
+msgstr ""
+
+#: inc/starter-content/magazine.php:51
+msgctxt "Theme starter content"
+msgid "Sound is half the picture"
+msgstr ""
+
+#: inc/starter-content/magazine.php:52
+msgctxt "Theme starter content"
+msgid "Audiences forgive soft focus. They never forgive bad audio."
+msgstr ""
+
+#: inc/starter-content/magazine.php:60
+msgctxt "Theme starter content"
+msgid "The case for a crew of three"
+msgstr ""
+
+#: inc/starter-content/magazine.php:61
+msgctxt "Theme starter content"
+msgid "Director, camera, sound. Everything else is a luxury until it is a necessity."
+msgstr ""
+
+#: inc/starter-content/magazine.php:87
+msgctxt "Theme starter content"
+msgid "Camera monitor"
+msgstr ""
+
+#: inc/starter-content/magazine.php:91
+msgctxt "Theme starter content"
+msgid "On set"
+msgstr ""
+
+#: inc/starter-content/magazine.php:95
+msgctxt "Theme starter content"
+msgid "Studio light"
+msgstr ""
+
+#: inc/starter-content/magazine.php:99
+msgctxt "Theme starter content"
+msgid "Crew"
+msgstr ""
+
+#: inc/starter-content/studio-pages.php:592
+msgctxt "Theme starter content"
+msgid "Why your brand needs a new story"
+msgstr ""
+
+#: inc/starter-content/studio-pages.php:593
+msgctxt "Theme starter content"
+msgid "Most brand films explain the company. The good ones make people feel what it is like to believe in it."
+msgstr ""
+
+#: inc/starter-content/studio-pages.php:601
+msgctxt "Theme starter content"
+msgid "What we learned shooting a music video in one night"
+msgstr ""
+
+#: inc/starter-content/studio-pages.php:610
+msgctxt "Theme starter content"
+msgid "Our process for a campaign film, start to finish"
+msgstr ""
+
+#: inc/starter-content/studio-pages.php:611
+msgctxt "Theme starter content"
+msgid "From the first call to the final export, here is what happens and when."
+msgstr ""
+
+#: inc/starter-content/studio-pages.php:651
+msgctxt "Theme starter content"
+msgid "Services"
 msgstr ""
 
 #. translators: Used between list items, there is a space after the comma.
@@ -3657,16 +4096,16 @@ msgstr ""
 msgid "Tags"
 msgstr ""
 
-#: inc/template-tags.php:199
+#: inc/template-tags.php:202
 msgid "Post author"
 msgstr ""
 
-#: inc/template-tags.php:201
+#: inc/template-tags.php:204
 msgid "Written by"
 msgstr ""
 
 #. translators: %s: Post title.
-#: inc/template-tags.php:224
+#: inc/template-tags.php:228
 #, php-format
 msgid "Edit<span class=\"screen-reader-text\"> \"%s\"</span>"
 msgstr ""
@@ -4205,7 +4644,7 @@ msgstr ""
 #: template-parts/post/content-gallery.php:43
 #: template-parts/post/content-image.php:35
 #: template-parts/post/content-video.php:56
-#: template-parts/post/content.php:44
+#: template-parts/post/content.php:51
 msgid "Pages:"
 msgstr ""
 
