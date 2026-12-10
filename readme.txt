@@ -112,6 +112,9 @@ Screenshot image: generated using AI (ChatGPT)
 
 == Changelog ==
 
+= Unreleased =
+* Improved: WPZOOM AI Connect is first in the recommended plugins and installs in one click from the dashboard
+
 = 2.3.6 =
 * Improved: Upgrading to Inspiro Premium: a copy of your theme settings and widgets is saved before the upgrade starts, and your settings are only converted when the uploaded file really is Inspiro Premium
 * New: When you upload a different WPZOOM theme while Inspiro is active, the "theme installed" screen now explains that it is a separate theme, and that Inspiro Premium is the upgrade that keeps your settings

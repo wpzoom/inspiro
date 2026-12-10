@@ -172,18 +172,9 @@
 			</div>
 
 			<?php
-			// WPZOOM AI Connect: install, activate or open it. Only where it can run (WordPress 6.9+, the Abilities API).
-			if ( function_exists( 'wp_register_ability' ) ) :
-				$inspiro_ai_file   = 'wpzoom-ai-connect/wpzoom-ai-connect.php';
-				$inspiro_ai_status = function_exists( 'inspiro_check_plugin_status' ) ? inspiro_check_plugin_status( $inspiro_ai_file ) : 'not_installed';
-				$inspiro_ai_action = null;
-				if ( 'active' === $inspiro_ai_status ) {
-					$inspiro_ai_action = array( __( 'Open AI Connect', 'inspiro' ), add_query_arg( array( 'page' => 'wpzoom-ai-connect', 'ref' => 'inspiro-theme-dashboard' ), admin_url( 'admin.php' ) ) );
-				} elseif ( 'installed' === $inspiro_ai_status && current_user_can( 'activate_plugin', $inspiro_ai_file ) ) {
-					$inspiro_ai_action = array( __( 'Activate AI Connect', 'inspiro' ), wp_nonce_url( admin_url( 'plugins.php?action=activate&plugin=' . rawurlencode( $inspiro_ai_file ) ), 'activate-plugin_' . $inspiro_ai_file ) );
-				} elseif ( 'not_installed' === $inspiro_ai_status && current_user_can( 'install_plugins' ) ) {
-					$inspiro_ai_action = array( __( 'Install AI Connect', 'inspiro' ), admin_url( 'plugin-install.php?s=wpzoom%2520ai%2520connect&tab=search&type=term' ) );
-				}
+			// WPZOOM AI Connect: install and activate it in one click, or open it. Only where it can run (WordPress 6.9+,
+			// the Abilities API).
+			if ( class_exists( 'WPZOOM_AI_Connect_Installer' ) && 'unsupported' !== WPZOOM_AI_Connect_Installer::state() ) :
 				?>
 			<div class="section">
 				<h4>
@@ -200,11 +191,28 @@
 					<?php esc_html_e( 'Connect Claude or ChatGPT to your site with the free WPZOOM AI Connect plugin, then just ask: change colors and layouts, add pages and sections, or replace the demo content with your own.', 'inspiro' ); ?>
 				</p>
 				<p class="section_footer">
-					<?php if ( $inspiro_ai_action ) : ?>
-					<a href="<?php echo esc_url( $inspiro_ai_action[1] ); ?>" class="button button-primary">
-						<?php echo esc_html( $inspiro_ai_action[0] ); ?>
-					</a>
-					<?php endif; ?>
+					<?php
+					WPZOOM_AI_Connect_Installer::button(
+						array(
+							'source' => 'inspiro-theme-dashboard',
+							'class'  => 'button button-primary',
+							'labels' => array(
+								'install'           => __( 'Install AI Connect', 'inspiro' ),
+								'activate'          => __( 'Activate AI Connect', 'inspiro' ),
+								'open'              => __( 'Open AI Connect', 'inspiro' ),
+								'installing'        => __( 'Installing AI Connect…', 'inspiro' ),
+								'activating'        => __( 'Activating…', 'inspiro' ),
+								'done'              => __( 'Done. Opening AI Connect…', 'inspiro' ),
+								'failed'            => __( 'That did not work:', 'inspiro' ),
+								'fallback'          => __( 'Install it from WordPress instead', 'inspiro' ),
+								'error_unsupported' => __( 'WPZOOM AI Connect needs WordPress 6.9 or newer.', 'inspiro' ),
+								'error_install'     => __( 'You are not allowed to install plugins on this site.', 'inspiro' ),
+								'error_activate'    => __( 'You are not allowed to activate plugins on this site.', 'inspiro' ),
+								'error_files'       => __( 'WordPress could not write the plugin files here.', 'inspiro' ),
+							),
+						)
+					);
+					?>
 					<a href="<?php echo esc_url( 'https://www.wpzoom.com/ai-connect/' ); ?>" target="_blank" class="button button-secondary-gray">
 						<?php esc_html_e( 'Learn more', 'inspiro' ); ?>
 					</a>

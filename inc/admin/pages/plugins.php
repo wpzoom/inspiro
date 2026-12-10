@@ -22,6 +22,11 @@ function inspiro_format_active_installs( $installs ) {
 
 $all_plugins = TGM_Plugin_Activation::$instance->plugins;
 
+// WPZOOM AI Connect first. TGMPA sorts its list by name, so it is moved to the front here.
+if ( isset( $all_plugins['wpzoom-ai-connect'] ) ) {
+	$all_plugins = array( 'wpzoom-ai-connect' => $all_plugins['wpzoom-ai-connect'] ) + $all_plugins;
+}
+
 if ( empty( $all_plugins ) ) {
 	$all_plugins = array();
 }

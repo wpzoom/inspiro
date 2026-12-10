@@ -485,12 +485,12 @@ if ( ! class_exists( 'Inspiro_After_Setup_Theme' ) ) {
 
 			);
 
-			// WPZOOM AI Connect, right after Starter Sites. It needs the Abilities API (WordPress 6.9+), so it is only
-			// recommended where it can run.
+			// WPZOOM AI Connect, first. It needs the Abilities API (WordPress 6.9+), so it is only recommended where it
+			// can run.
 			if ( function_exists( 'wp_register_ability' ) ) {
 				array_splice(
 					$plugins,
-					1,
+					0,
 					0,
 					array(
 						array(

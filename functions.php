@@ -34,6 +34,11 @@ if ( version_compare( $GLOBALS['wp_version'], '5.3', '<' ) ) {
 require INSPIRO_THEME_DIR . 'inc/classes/class-tgm-plugin-activation.php';
 
 /**
+ * WPZOOM AI Connect installer: one-click install of the recommended AI Connect plugin from the theme dashboard.
+ */
+require_once INSPIRO_THEME_DIR . 'inc/classes/class-wpzoom-ai-connect-installer.php';
+
+/**
  * Setup helper functions.
  */
 require INSPIRO_THEME_DIR . 'inc/common-functions.php';
