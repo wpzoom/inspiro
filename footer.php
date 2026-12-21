@@ -18,7 +18,13 @@
 
 		<?php do_action( 'inspiro_before_footer' ); ?>
 
-		<?php if ( ! function_exists( 'elementor_theme_do_location' ) || ! elementor_theme_do_location( 'footer' ) ) : ?>
+		<?php
+		// A footer from the WPZOOM Elementor Addons builder comes first, unless Elementor Pro's Theme Builder has one for this page.
+		$inspiro_elementor_pro_footer = function_exists( 'elementor_location_exits' ) && elementor_location_exits( 'footer', true );
+		$inspiro_builder_footer       = ! $inspiro_elementor_pro_footer && function_exists( 'wpzoom_elementor_hf_render' ) && wpzoom_elementor_hf_render( 'footer' );
+		?>
+
+		<?php if ( ! $inspiro_builder_footer && ( ! function_exists( 'elementor_theme_do_location' ) || ! elementor_theme_do_location( 'footer' ) ) ) : ?>
 
 			<?php get_template_part( 'template-parts/footer/footer', 'instagram-widget' ); ?>
 

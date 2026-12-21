@@ -29,7 +29,8 @@
 
 	<?php do_action( 'inspiro_before_header' ); ?>
 
-	<?php if ( ! function_exists( 'elementor_theme_do_location' ) || ! elementor_theme_do_location( 'header' ) ) : ?>
+	<?php // Elementor Pro's Theme Builder header first, then a header from the WPZOOM Elementor Addons builder. ?>
+	<?php if ( ( ! function_exists( 'elementor_theme_do_location' ) || ! elementor_theme_do_location( 'header' ) ) && ! ( function_exists( 'wpzoom_elementor_hf_render' ) && wpzoom_elementor_hf_render( 'header' ) ) ) : ?>
 		<header id="masthead" class="site-header" role="banner">
 			<?php do_action( 'inspiro_masthead_start' ); ?>
 			<?php get_template_part( 'template-parts/navigation/navigation', 'primary' ); ?>
