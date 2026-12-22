@@ -77,8 +77,8 @@
         // margin-top: -2.5em;
 
         &.cover_fullscreen {
-            height: 100vh;
-            max-height: 100vh;
+            height: var(--inspiro-screen-height, 100vh);
+            max-height: var(--inspiro-screen-height, 100vh);
             max-height: -webkit-fill-available;
         }
 

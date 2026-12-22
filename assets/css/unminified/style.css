@@ -2389,8 +2389,8 @@ body:not(.title-tagline-hidden) .site-branding-text {
 .has-header-video.inspiro-front-page .custom-header,
 .has-header-video.home.blog .custom-header {
     display: table;
-    height: 100vh;
-    max-height: 100vh;
+    height: var(--inspiro-screen-height, 100vh);
+    max-height: var(--inspiro-screen-height, 100vh);
     max-height: -webkit-fill-available;
     width: 100%;
     overflow: hidden;
@@ -2404,7 +2404,7 @@ body:not(.title-tagline-hidden) .site-branding-text {
     right: 0;
     top: 0;
     width: 100%;
-    min-height: 100vh; /* fall-back */
+    min-height: var(--inspiro-screen-height, 100vh); /* fall-back */
     min-height: -webkit-fill-available;
     min-height: fill-available;
 }
@@ -2476,8 +2476,8 @@ body:not(.title-tagline-hidden) .site-branding-text {
 .has-header-video .custom-header-media iframe {
     width: 100vw;
     height: 56.25vw;
-    min-height: 100vh;
-    min-width: 177.77vh;
+    min-height: var(--inspiro-screen-height, 100vh);
+    min-width: calc(var(--inspiro-screen-height, 100vh) * 1.7777);
     position: absolute;
     top: 50%;
     left: 50%;
@@ -9079,8 +9079,8 @@ body > .is-root-container,
 }
 .page .entry-cover-image.cover_fullscreen,
 .single .entry-cover-image.cover_fullscreen {
-    height: 100vh;
-    max-height: 100vh;
+    height: var(--inspiro-screen-height, 100vh);
+    max-height: var(--inspiro-screen-height, 100vh);
     max-height: -webkit-fill-available;
 }
 .page .entry-cover-image:after,
@@ -11308,13 +11308,13 @@ figure {
     }
     .inspiro-front-page.has-header-image .custom-header-media, .inspiro-front-page.has-header-video .custom-header-media {
         height: 1200px;
-        height: 100vh;
+        height: var(--inspiro-screen-height, 100vh);
         max-height: 100%;
         overflow: hidden;
     }
     .home.blog.has-header-image .custom-header-media, .home.blog.has-header-video .custom-header-media {
         height: 1200px;
-        height: 100vh;
+        height: var(--inspiro-screen-height, 100vh);
         max-height: 100%;
         overflow: hidden;
     }
@@ -11325,10 +11325,10 @@ figure {
         height: 33%;
     }
     .admin-bar.inspiro-front-page.has-header-image .custom-header-media, .admin-bar.inspiro-front-page.has-header-video .custom-header-media {
-        height: calc(100vh - 32px);
+        height: calc(var(--inspiro-screen-height, 100vh) - 32px);
     }
     .admin-bar.home.blog.has-header-image .custom-header-media, .admin-bar.home.blog.has-header-video .custom-header-media {
-        height: calc(100vh - 32px);
+        height: calc(var(--inspiro-screen-height, 100vh) - 32px);
     }
     /* Secondary */
     #secondary {

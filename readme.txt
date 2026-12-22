@@ -114,6 +114,7 @@ Screenshot image: generated using AI (ChatGPT)
 
 = 2.3.8 =
 * New: headers and footers built in Elementor with WPZOOM Elementor Addons
+* Fixed: Full-height header image zooming in while scrolling in Chrome on iPhone
 
 = 2.3.7 =
 * New: "Edit your site with AI" card on the theme dashboard, with WPZOOM AI Connect first in the recommended plugins

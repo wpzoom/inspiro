@@ -118,6 +118,46 @@
 		}
 	}
 
+	/*
+	 * Chrome on iOS resizes the page when its address bar hides, so 100vh grows
+	 * while scrolling and full-height images zoom in. Keep the first measured
+	 * height and measure again only when the width changes (rotation).
+	 */
+	function lockScreenHeight() {
+		const root = document.documentElement;
+		let lockedWidth = window.innerWidth;
+		let lockTimer;
+
+		function measure() {
+			const probe = document.createElement( 'div' );
+			probe.style.cssText =
+				'position:absolute;top:0;width:0;height:100vh;visibility:hidden;';
+			document.body.appendChild( probe );
+			root.style.setProperty(
+				'--inspiro-screen-height',
+				probe.offsetHeight + 'px'
+			);
+			document.body.removeChild( probe );
+		}
+
+		measure();
+
+		$( window ).on( 'resize', function () {
+			if ( window.innerWidth === lockedWidth ) {
+				return;
+			}
+			lockedWidth = window.innerWidth;
+			measure();
+			// The height can settle a moment after the width on rotation.
+			clearTimeout( lockTimer );
+			lockTimer = setTimeout( measure, 300 );
+		} );
+	}
+
+	if ( checkiOS() ) {
+		lockScreenHeight();
+	}
+
 	// Fire on document ready.
 	$( document ).ready( function () {
 		$body.addClass( 'inspiro-page-ready' );

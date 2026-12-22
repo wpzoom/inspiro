@@ -122,7 +122,7 @@
         &.has-header-image .custom-header-media,
         &.has-header-video .custom-header-media {
             height: 1200px;
-            height: 100vh;
+            height: var(--inspiro-screen-height, 100vh);
             max-height: 100%;
             overflow: hidden;
         }
@@ -131,7 +131,7 @@
         &.has-header-image .custom-header-media,
         &.has-header-video .custom-header-media {
             height: 1200px;
-            height: 100vh;
+            height: var(--inspiro-screen-height, 100vh);
             max-height: 100%;
             overflow: hidden;
         }
@@ -152,13 +152,13 @@
         &.inspiro-front-page {
             &.has-header-image .custom-header-media,
             &.has-header-video .custom-header-media {
-                height: calc(100vh - 32px);
+                height: calc(var(--inspiro-screen-height, 100vh) - 32px);
             }
         }
         &.home.blog {
             &.has-header-image .custom-header-media,
             &.has-header-video .custom-header-media {
-                height: calc(100vh - 32px);
+                height: calc(var(--inspiro-screen-height, 100vh) - 32px);
             }
         }
     }
